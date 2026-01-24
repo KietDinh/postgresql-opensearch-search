@@ -1,0 +1,48 @@
+
+🔎 Query: 'something for writing notes' (Took 0.0136s)
+------------------------------------------------------------------------------------------
+SCORE    | PRICE    | DESCRIPTION
+------------------------------------------------------------------------------------------
+1.4563   | $27.00   | Stylus Pen for iPad, Pencil for iPad Pro 12.9/11/10.5/9.7 Inch Air 5/4/3/2/1 iPad 10/9/8/7/6/5/4 Mini 6/5/4/3/2 Generation Alternative Drawing Writing Digital Stylist for Touch Screens (Jet White)
+1.4442   | $3.00    | The High Note
+1.4264   | $20.00   | Stylus Pen for iPad, Pencil Styluses for iPad 8/7/6/5/4/3/2 Generation Air 4/3/2/1 Mini 5/4/3/2/1 iPad Pro 12.9/11/10.5/9.7 Alternative Drawing Smart Stylist for Touch Screens Digital Tablet Pens
+1.4228   | $34.00   | Stylus Pen for iPad, Pencil Styluses for iPad 9/8/7/6/5/4/3/2 Generation Air 4/3/2/1 Mini 6/5/4/3/2/1 iPad Pro 12.9/11/10.5/9.7 Alternative Drawing Smart Stylist for Touch Screens Digital Tablet Pens
+1.4146   | $79.00   | LAOZHOU Stylus Pen for iPad,Pencil for iPad Pro 12.9/11/10.5/9.7 Inch Air 4/3/2/1 iPad 9/8/7/6/5/4/3/2 Mini 6/5/4/3/2/1 Generation Alternative Drawing Writing Digital,White,BUTENY-Stylus-White
+1.4064   | $12.00   | Stylus Pen for iPad, Active Pencil Compatible with Apple iPad Pro 9.7/10.5/11/12.9 Inch Air 2nd/3rd/4th iPad 4/5/6/7/8/9th Gen Mini 4/5/6th Alternative Drawing Writing Stylist for Touch Screens
+1.4024   | $42.00   | The Pencil
+1.4012   | $28.00   | ORIbox Stylus Pen for iPad, Digital Pencil Smooth Precision Capacitive Pen Ultra Fine Point, Universal for iPhone/iPad Pro/Mini/Air/Android/Microsoft/Surface and Other Touch Screens, E-White
+1.4002   | $9.00    | Stylus Pens for Touch Screens, Upgraded Pencil Compatible with iPad Generation Pro Air Mini iPhone Galaxy Surface Kindle Fire Android Alternative Tablet Stylist Smart Digital Drawing Pen (Jet Black)
+1.3956   | $10.00   | Boogie Board Jot Writing Tablet Replacement Styluses - for 8.5 in Jot Writing Tablets, 4 pack
+
+
+🔎 Query: 'toy for a toddler' (Took 0.0504s)
+------------------------------------------------------------------------------------------
+SCORE    | PRICE    | DESCRIPTION
+------------------------------------------------------------------------------------------
+1.6856   | $5.00    | Fisher-Price Little People Toddler Playset Friendly School Musical Toy With Figures & Accessories For 1+ Years [Amazon Exclusive]
+1.6816   | $24.00   | Fisher-Price Little People Toddler Playset Light-Up Learning Camper Toy With Smart St, Figures & Accessories For 1+ Years
+1.6779   | $15.00   | CP Toy Constructive Playthings Dinosaur Set for Toddlers, Soft and Squeezable Dino Toys for Kids,TNZ-3
+1.6604   | $7.00    | Fisher-Price Little People Musical Toddler Toy Serve It Up Food Truck Vehicle With 2 Figures For Pretend Play 1+ Years
+1.6484   | $50.00   | Playskool Roll and Go Critters Vehicle Toys for Toddlers 1 Year Old and Up, Includes 2 Vehicles, 2 Figures Amazon Exclusive)
+1.6415   | $18.00   | Fisher-Price Little People Toddler Learning Toy, See 'n Say The Farmer Says, Interactive-Game with Music Sounds and Phrases 18+ Months
+1.6406   | $42.00   | Fisher-Price Little People Toddler Playhouse Big Helpers Home Electronic Playset with Figures & Accessories for 1+ Years
+1.6380   | $21.00   | Fisher-Price Little People Toddler Playset Cuddle & Play Nursery with Baby Figures & Accessories for Pretend Play 18+ Months
+1.6358   | $23.00   | Fisher-Price Little People Toddler Toy Helpful Neighbor's Garage Playset with Spiral Ramp and 2 Wheelies Cars for 18+ Months
+1.6325   | $89.00   | Disney Princess Toddler Toy Little People Get Ready with Rapunzel 10-Piece Playset for Pretend Play 18+ Months
+
+
+🔎 Query: 'kitchen appliance' (Took 0.0502s)
+------------------------------------------------------------------------------------------
+SCORE    | PRICE    | DESCRIPTION
+------------------------------------------------------------------------------------------
+1.4299   | $109.00  | Chef Works Men's Basic Chef Pant
+1.4185   | $18.00   | Chef Code Men's Kitchen Basic Cook Shirt
+1.4135   | $46.00   | Chef Designs Men's Button-Front Cook Shirt
+1.4057   | $33.00   | Chef Works Unisex English Chef Apron
+1.3850   | $229.00  | Sterling 97447-NA McAllister 23-in. 18 Gauge Single Bowl Undermount Kitchen Sink, Brushed Stainless
+1.3825   | $12.00   | KOHLER K-73155-CP Composed Cabinet Knob, Polished Chrome
+1.3806   | $124.00  | ECCO Men's Helsinki 2.0 Loafer
+1.3705   | $178.00  | Frye Men's Lewis Venetian Loafer
+1.3703   | $18.00   | Chef Designs Men's Baggy Chef Pant
+1.3650   | $15.00   | Chef Designs Men's RK Cook Shirt
+
